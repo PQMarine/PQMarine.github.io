@@ -296,6 +296,7 @@
   crossfadeTabs("ifaceTabs", "ifaceFrame", "ifaceCap", " interface");
   crossfadeTabs("uw2LookTabs", "uw2LookFrame", "uw2LookCap", " mode in Ultima Underworld II");
   crossfadeTabs("helpTabs", "helpFrame", "helpCap", " in the help window");
+  crossfadeTabs("questTabs", "questFrame", "questCap", " in the quest log");
   crossfadeTabs("optTabs", "optFrame", "optCap", " options");
   crossfadeTabs("cvTabs", "cvFrame", "cvCap", " colour filter");
   crossfadeTabs("hoodTabs", "hoodFrame", "hoodCap", " debug view");

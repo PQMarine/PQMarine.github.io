@@ -81,7 +81,7 @@ body::after {
 .brand img { filter: drop-shadow(0 0 8px var(--glow)); }
 .nav-links { display: flex; gap: 4px; margin-left: auto; }
 .nav-links a {
-  color: var(--muted); font-size: 14px; font-weight: 500;
+  color: var(--muted); font-size: 14px; font-weight: 500; white-space: nowrap;
   padding: 6px 12px; border-radius: 999px;
   transition: color 0.2s, background 0.2s;
 }
@@ -681,7 +681,7 @@ blockquote {
   .uw2-inner { grid-template-columns: 1fr; padding: 36px; }
   .light { grid-template-columns: 1fr; gap: 24px; }
 }
-@media (max-width: 1060px) {
+@media (max-width: 1200px) {
   .nav { gap: 12px; }
   .nav-gh { display: none; }
   .nav-toggle {
